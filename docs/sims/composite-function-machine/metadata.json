@@ -1,13 +1,11 @@
 {
   "title": "Composite Function Machine",
   "creator": "Dan McCreary",
-  "subject": "High School Geometry",
+  "subject": "IB Mathematics Functions",
   "description": "Interactive MicroSim for composite function machine",
   "date": "2026-04-03",
   "educational": {
     "gradeLevel": [
-      "9",
-      "10",
       "11",
       "12"
     ],
