@@ -1,9 +1,9 @@
 ---
 title: Constant and Identity Function Grapher
 description: Interactive p5.js MicroSim for constant and identity function grapher.
-image: /sims/constant-identity-grapher/constant-identity-grapher.png
-og:image: /sims/constant-identity-grapher/constant-identity-grapher.png
-twitter:image: /sims/constant-identity-grapher/constant-identity-grapher.png
+image: sims/constant-identity-grapher/constant-identity-grapher.png
+og:image: sims/constant-identity-grapher/constant-identity-grapher.png
+twitter:image: sims/constant-identity-grapher/constant-identity-grapher.png
 social:
    cards: false
 quality_score: 0

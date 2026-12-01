@@ -1,9 +1,9 @@
 ---
 title: Window Settings Simulator
 description: Interactive p5.js MicroSim for window settings simulator.
-image: /sims/window-settings-simulator/window-settings-simulator.png
-og:image: /sims/window-settings-simulator/window-settings-simulator.png
-twitter:image: /sims/window-settings-simulator/window-settings-simulator.png
+image: sims/window-settings-simulator/window-settings-simulator.png
+og:image: sims/window-settings-simulator/window-settings-simulator.png
+twitter:image: sims/window-settings-simulator/window-settings-simulator.png
 social:
    cards: false
 quality_score: 0

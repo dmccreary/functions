@@ -1,9 +1,9 @@
 ---
 title: Domain Restriction Finder
 description: Interactive p5.js MicroSim for domain restriction finder.
-image: /sims/domain-restriction-finder/domain-restriction-finder.png
-og:image: /sims/domain-restriction-finder/domain-restriction-finder.png
-twitter:image: /sims/domain-restriction-finder/domain-restriction-finder.png
+image: sims/domain-restriction-finder/domain-restriction-finder.png
+og:image: sims/domain-restriction-finder/domain-restriction-finder.png
+twitter:image: sims/domain-restriction-finder/domain-restriction-finder.png
 social:
    cards: false
 quality_score: 0

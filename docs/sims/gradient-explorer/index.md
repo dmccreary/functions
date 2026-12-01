@@ -1,9 +1,9 @@
 ---
 title: Gradient Explorer
 description: Interactive p5.js MicroSim for gradient explorer.
-image: /sims/gradient-explorer/gradient-explorer.png
-og:image: /sims/gradient-explorer/gradient-explorer.png
-twitter:image: /sims/gradient-explorer/gradient-explorer.png
+image: sims/gradient-explorer/gradient-explorer.png
+og:image: sims/gradient-explorer/gradient-explorer.png
+twitter:image: sims/gradient-explorer/gradient-explorer.png
 social:
    cards: false
 quality_score: 0

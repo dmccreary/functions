@@ -1,9 +1,9 @@
 ---
 title: Transformation Explorer
 description: Interactive p5.js MicroSim for transformation explorer.
-image: /sims/transformation-explorer/transformation-explorer.png
-og:image: /sims/transformation-explorer/transformation-explorer.png
-twitter:image: /sims/transformation-explorer/transformation-explorer.png
+image: sims/transformation-explorer/transformation-explorer.png
+og:image: sims/transformation-explorer/transformation-explorer.png
+twitter:image: sims/transformation-explorer/transformation-explorer.png
 social:
    cards: false
 quality_score: 0

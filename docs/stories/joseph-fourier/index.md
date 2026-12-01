@@ -1,9 +1,9 @@
 ---
 title: Joseph Fourier - From Waves to Music
 description: How Joseph Fourier discovered that any complicated wave can be built from simple sines and cosines, inventing the math behind music, heat, and modern signal processing.
-image: /stories/joseph-fourier/cover.png
-og:image: /stories/joseph-fourier/cover.png
-twitter:image: /stories/joseph-fourier/cover.png
+image: stories/joseph-fourier/cover.png
+og:image: stories/joseph-fourier/cover.png
+twitter:image: stories/joseph-fourier/cover.png
 social:
    cards: false
 ---

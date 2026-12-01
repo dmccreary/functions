@@ -1,9 +1,9 @@
 ---
-title: Alan Turing: The Secret Codebreaker Who Saved Millions
+title: "Alan Turing: The Secret Codebreaker Who Saved Millions"
 description: How Alan Turing used mathematical functions, logic, and computing machines to crack the Nazi Enigma code and lay the foundation for modern computer science.
-image: /stories/alan-turing/cover.png
-og:image: /stories/alan-turing/cover.png
-twitter:image: /stories/alan-turing/cover.png
+image: stories/alan-turing/cover.png
+og:image: stories/alan-turing/cover.png
+twitter:image: stories/alan-turing/cover.png
 social:
    cards: false
 ---

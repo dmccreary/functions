@@ -1,9 +1,9 @@
 ---
 title: Inverse Function Reflector
 description: Interactive p5.js MicroSim for inverse function reflector.
-image: /sims/inverse-function-reflector/inverse-function-reflector.png
-og:image: /sims/inverse-function-reflector/inverse-function-reflector.png
-twitter:image: /sims/inverse-function-reflector/inverse-function-reflector.png
+image: sims/inverse-function-reflector/inverse-function-reflector.png
+og:image: sims/inverse-function-reflector/inverse-function-reflector.png
+twitter:image: sims/inverse-function-reflector/inverse-function-reflector.png
 social:
    cards: false
 quality_score: 0

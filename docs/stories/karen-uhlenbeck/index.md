@@ -1,9 +1,9 @@
 ---
 title: Karen Uhlenbeck - Functions for the Future in Soap Bubbles
 description: How Karen Uhlenbeck used soap films, minimal surfaces, and gauge theory to reshape modern geometry and become the first woman to win the Abel Prize.
-image: /stories/karen-uhlenbeck/cover.png
-og:image: /stories/karen-uhlenbeck/cover.png
-twitter:image: /stories/karen-uhlenbeck/cover.png
+image: stories/karen-uhlenbeck/cover.png
+og:image: stories/karen-uhlenbeck/cover.png
+twitter:image: stories/karen-uhlenbeck/cover.png
 social:
    cards: false
 ---

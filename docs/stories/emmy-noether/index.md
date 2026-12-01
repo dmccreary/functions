@@ -1,9 +1,9 @@
 ---
-title: Emmy Noether: The Equation of Hope and Symmetry
+title: "Emmy Noether: The Equation of Hope and Symmetry"
 description: How Emmy Noether, denied professorships for being a woman, built the algebraic foundations of modern physics and proved symmetry is the soul of mathematics.
-image: /stories/emmy-noether/cover.png
-og:image: /stories/emmy-noether/cover.png
-twitter:image: /stories/emmy-noether/cover.png
+image: stories/emmy-noether/cover.png
+og:image: stories/emmy-noether/cover.png
+twitter:image: stories/emmy-noether/cover.png
 social:
    cards: false
 ---

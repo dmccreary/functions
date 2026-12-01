@@ -3,6 +3,8 @@ title: Rick Rendering Test
 description: This test page shows all mascot images as well as the admonition styles for our pedagogical agent Rick
 image: img/mascot/welcome.png
 og:image: img/mascot/welcome.png
+social:
+   cards: false
 ---
 # Rick - Mascot Test
 

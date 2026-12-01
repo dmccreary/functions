@@ -1,9 +1,9 @@
 ---
 title: Exponential Model Simulator
 description: Interactive p5.js MicroSim for exponential model simulator.
-image: /sims/exponential-model-simulator/exponential-model-simulator.png
-og:image: /sims/exponential-model-simulator/exponential-model-simulator.png
-twitter:image: /sims/exponential-model-simulator/exponential-model-simulator.png
+image: sims/exponential-model-simulator/exponential-model-simulator.png
+og:image: sims/exponential-model-simulator/exponential-model-simulator.png
+twitter:image: sims/exponential-model-simulator/exponential-model-simulator.png
 social:
    cards: false
 quality_score: 0

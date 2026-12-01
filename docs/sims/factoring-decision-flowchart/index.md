@@ -1,9 +1,9 @@
 ---
 title: Factoring Decision Flowchart
 description: Interactive p5.js MicroSim for factoring decision flowchart.
-image: /sims/factoring-decision-flowchart/factoring-decision-flowchart.png
-og:image: /sims/factoring-decision-flowchart/factoring-decision-flowchart.png
-twitter:image: /sims/factoring-decision-flowchart/factoring-decision-flowchart.png
+image: sims/factoring-decision-flowchart/factoring-decision-flowchart.png
+og:image: sims/factoring-decision-flowchart/factoring-decision-flowchart.png
+twitter:image: sims/factoring-decision-flowchart/factoring-decision-flowchart.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Regression Model Fitter
 description: Interactive p5.js MicroSim for regression model fitter.
-image: /sims/regression-model-fitter/regression-model-fitter.png
-og:image: /sims/regression-model-fitter/regression-model-fitter.png
-twitter:image: /sims/regression-model-fitter/regression-model-fitter.png
+image: sims/regression-model-fitter/regression-model-fitter.png
+og:image: sims/regression-model-fitter/regression-model-fitter.png
+twitter:image: sims/regression-model-fitter/regression-model-fitter.png
 social:
    cards: false
 quality_score: 0

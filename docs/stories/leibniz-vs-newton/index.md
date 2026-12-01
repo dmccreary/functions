@@ -1,9 +1,9 @@
 ---
 title: Leibniz vs. Newton and the Notation Wars
 description: How a polymath in Hanover and a recluse in Cambridge invented calculus independently, fought bitterly over the credit, and why Leibniz's dy/dx still rules every classroom today.
-image: /stories/leibniz-vs-newton/cover.png
-og:image: /stories/leibniz-vs-newton/cover.png
-twitter:image: /stories/leibniz-vs-newton/cover.png
+image: stories/leibniz-vs-newton/cover.png
+og:image: stories/leibniz-vs-newton/cover.png
+twitter:image: stories/leibniz-vs-newton/cover.png
 social:
    cards: false
 ---

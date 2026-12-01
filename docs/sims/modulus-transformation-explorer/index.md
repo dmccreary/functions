@@ -1,9 +1,9 @@
 ---
 title: Modulus Transformation Explorer
 description: Interactive p5.js MicroSim for modulus transformation explorer.
-image: /sims/modulus-transformation-explorer/modulus-transformation-explorer.png
-og:image: /sims/modulus-transformation-explorer/modulus-transformation-explorer.png
-twitter:image: /sims/modulus-transformation-explorer/modulus-transformation-explorer.png
+image: sims/modulus-transformation-explorer/modulus-transformation-explorer.png
+og:image: sims/modulus-transformation-explorer/modulus-transformation-explorer.png
+twitter:image: sims/modulus-transformation-explorer/modulus-transformation-explorer.png
 social:
    cards: false
 quality_score: 0

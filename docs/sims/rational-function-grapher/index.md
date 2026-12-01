@@ -1,9 +1,9 @@
 ---
 title: Rational Function Grapher
 description: Interactive p5.js MicroSim for rational function grapher.
-image: /sims/rational-function-grapher/rational-function-grapher.png
-og:image: /sims/rational-function-grapher/rational-function-grapher.png
-twitter:image: /sims/rational-function-grapher/rational-function-grapher.png
+image: sims/rational-function-grapher/rational-function-grapher.png
+og:image: sims/rational-function-grapher/rational-function-grapher.png
+twitter:image: sims/rational-function-grapher/rational-function-grapher.png
 social:
    cards: false
 quality_score: 0

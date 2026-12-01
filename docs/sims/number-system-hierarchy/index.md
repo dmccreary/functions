@@ -1,9 +1,9 @@
 ---
 title: Number System Hierarchy
 description: Interactive p5.js MicroSim for number system hierarchy.
-image: /sims/number-system-hierarchy/number-system-hierarchy.png
-og:image: /sims/number-system-hierarchy/number-system-hierarchy.png
-twitter:image: /sims/number-system-hierarchy/number-system-hierarchy.png
+image: sims/number-system-hierarchy/number-system-hierarchy.png
+og:image: sims/number-system-hierarchy/number-system-hierarchy.png
+twitter:image: sims/number-system-hierarchy/number-system-hierarchy.png
 social:
    cards: false
 quality_score: 0

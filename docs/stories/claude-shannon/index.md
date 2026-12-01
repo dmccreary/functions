@@ -1,9 +1,9 @@
 ---
 title: Claude Shannon - The Network Weaver Who Invented Information
 description: How a juggling unicyclist at Bell Labs turned Boolean functions into the language of every computer, phone, and signal in the digital age.
-image: /stories/claude-shannon/cover.png
-og:image: /stories/claude-shannon/cover.png
-twitter:image: /stories/claude-shannon/cover.png
+image: stories/claude-shannon/cover.png
+og:image: stories/claude-shannon/cover.png
+twitter:image: stories/claude-shannon/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Ronald Ross - The Pandemic Modeler
 description: How Ronald Ross proved mosquitoes carry malaria and then invented mathematical epidemiology, using functions and equations to predict how diseases spread through populations.
-image: /stories/ronald-ross/cover.png
-og:image: /stories/ronald-ross/cover.png
-twitter:image: /stories/ronald-ross/cover.png
+image: stories/ronald-ross/cover.png
+og:image: stories/ronald-ross/cover.png
+twitter:image: stories/ronald-ross/cover.png
 social:
    cards: false
 ---

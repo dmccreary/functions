@@ -1,9 +1,9 @@
 ---
 title: Quadratic Equation Solver
 description: Interactive p5.js MicroSim for quadratic equation solver.
-image: /sims/quadratic-equation-solver/quadratic-equation-solver.png
-og:image: /sims/quadratic-equation-solver/quadratic-equation-solver.png
-twitter:image: /sims/quadratic-equation-solver/quadratic-equation-solver.png
+image: sims/quadratic-equation-solver/quadratic-equation-solver.png
+og:image: sims/quadratic-equation-solver/quadratic-equation-solver.png
+twitter:image: sims/quadratic-equation-solver/quadratic-equation-solver.png
 social:
    cards: false
 quality_score: 0

@@ -51,7 +51,7 @@ This report rates the overall quality of the course description for the purpose 
 - Identifies content gaps and strengths
 - Suggests areas of improvement
 
-[View the Course Description Quality Assessment](course-description-assessment.md)
+This Course Description Quality Assessment report has not been generated yet.
 
 ### Learning Graph Quality Validation
 

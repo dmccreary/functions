@@ -1,9 +1,9 @@
 ---
 title: Simultaneous Equations Visualizer
 description: Interactive p5.js MicroSim for simultaneous equations visualizer.
-image: /sims/simultaneous-equations-visualiser/simultaneous-equations-visualiser.png
-og:image: /sims/simultaneous-equations-visualiser/simultaneous-equations-visualiser.png
-twitter:image: /sims/simultaneous-equations-visualiser/simultaneous-equations-visualiser.png
+image: sims/simultaneous-equations-visualiser/simultaneous-equations-visualiser.png
+og:image: sims/simultaneous-equations-visualiser/simultaneous-equations-visualiser.png
+twitter:image: sims/simultaneous-equations-visualiser/simultaneous-equations-visualiser.png
 social:
    cards: false
 quality_score: 0

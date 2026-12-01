@@ -222,7 +222,7 @@ function draw() {
 
 ## Testing
 
-Use the [Celebration Animation Tester](../celebration-animation-tester/index.md) MicroSim to preview all animations and experiment with different speeds.
+A Celebration Animation Tester MicroSim for previewing all animations and experimenting with different speeds has not been built yet.
 
 ## File Sizes
 

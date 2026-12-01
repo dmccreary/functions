@@ -1,9 +1,9 @@
 ---
 title: Maryam Mirzakhani - The Invisible Architect
 description: How Maryam Mirzakhani, the first woman to win the Fields Medal, used functions, curves, and surfaces to reveal the hidden architecture of abstract mathematical worlds.
-image: /stories/maryam-mirzakhani/cover.png
-og:image: /stories/maryam-mirzakhani/cover.png
-twitter:image: /stories/maryam-mirzakhani/cover.png
+image: stories/maryam-mirzakhani/cover.png
+og:image: stories/maryam-mirzakhani/cover.png
+twitter:image: stories/maryam-mirzakhani/cover.png
 social:
    cards: false
 ---

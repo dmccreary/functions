@@ -1,9 +1,9 @@
 ---
 title: Function Feature Identifier
 description: Interactive p5.js MicroSim for function feature identifier.
-image: /sims/function-feature-identifier/function-feature-identifier.png
-og:image: /sims/function-feature-identifier/function-feature-identifier.png
-twitter:image: /sims/function-feature-identifier/function-feature-identifier.png
+image: sims/function-feature-identifier/function-feature-identifier.png
+og:image: sims/function-feature-identifier/function-feature-identifier.png
+twitter:image: sims/function-feature-identifier/function-feature-identifier.png
 social:
    cards: false
 quality_score: 0

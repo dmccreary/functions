@@ -1,9 +1,9 @@
 ---
 title: Linear Model Builder
 description: Interactive p5.js MicroSim for linear model builder.
-image: /sims/linear-model-builder/linear-model-builder.png
-og:image: /sims/linear-model-builder/linear-model-builder.png
-twitter:image: /sims/linear-model-builder/linear-model-builder.png
+image: sims/linear-model-builder/linear-model-builder.png
+og:image: sims/linear-model-builder/linear-model-builder.png
+twitter:image: sims/linear-model-builder/linear-model-builder.png
 social:
    cards: false
 quality_score: 0

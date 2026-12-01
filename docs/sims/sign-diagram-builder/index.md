@@ -1,9 +1,9 @@
 ---
 title: Sign Diagram Builder
 description: Interactive p5.js MicroSim for sign diagram builder.
-image: /sims/sign-diagram-builder/sign-diagram-builder.png
-og:image: /sims/sign-diagram-builder/sign-diagram-builder.png
-twitter:image: /sims/sign-diagram-builder/sign-diagram-builder.png
+image: sims/sign-diagram-builder/sign-diagram-builder.png
+og:image: sims/sign-diagram-builder/sign-diagram-builder.png
+twitter:image: sims/sign-diagram-builder/sign-diagram-builder.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
 title: Function vs Non-Function Mapping
 description: Interactive p5.js MicroSim for function vs non-function mapping.
-image: /sims/function-vs-non-function-mapping/function-vs-non-function-mapping.png
-og:image: /sims/function-vs-non-function-mapping/function-vs-non-function-mapping.png
-twitter:image: /sims/function-vs-non-function-mapping/function-vs-non-function-mapping.png
+image: sims/function-vs-non-function-mapping/function-vs-non-function-mapping.png
+og:image: sims/function-vs-non-function-mapping/function-vs-non-function-mapping.png
+twitter:image: sims/function-vs-non-function-mapping/function-vs-non-function-mapping.png
 social:
    cards: false
 quality_score: 0

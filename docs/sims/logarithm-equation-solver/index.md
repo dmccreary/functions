@@ -1,9 +1,9 @@
 ---
 title: Logarithm Equation Solver
 description: Interactive p5.js MicroSim for logarithm equation solver.
-image: /sims/logarithm-equation-solver/logarithm-equation-solver.png
-og:image: /sims/logarithm-equation-solver/logarithm-equation-solver.png
-twitter:image: /sims/logarithm-equation-solver/logarithm-equation-solver.png
+image: sims/logarithm-equation-solver/logarithm-equation-solver.png
+og:image: sims/logarithm-equation-solver/logarithm-equation-solver.png
+twitter:image: sims/logarithm-equation-solver/logarithm-equation-solver.png
 social:
    cards: false
 quality_score: 0

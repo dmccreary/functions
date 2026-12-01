@@ -82,6 +82,7 @@ nav:
     - Quadratic Equation Solver: sims/quadratic-equation-solver/index.md
     - Rational Function Grapher: sims/rational-function-grapher/index.md
     - Regression Model Fitter: sims/regression-model-fitter/index.md
+    - Shared Animation Library: sims/shared-libs/index.md
     - Sign Diagram Builder: sims/sign-diagram-builder/index.md
     - Simultaneous Equations Visualiser: sims/simultaneous-equations-visualiser/index.md
     - Transformation Explorer: sims/transformation-explorer/index.md
@@ -128,6 +129,8 @@ nav:
 
 theme:
   name: material
+  variant: classic
+  custom_dir: overrides
   logo: img/mascot/neutral.png
   favicon: img/favicon.ico
   features:
@@ -145,8 +148,21 @@ plugins:
   - search
   - social
 
-hooks:
-  - plugins/social_override.py
+# Zensical does not support `hooks:` at all, so the old
+# `plugins/social_override.py` hook (deleted) has been replaced by
+# `overrides/main.html` (theme.custom_dir above), which generates the same
+# per-page og:image/twitter:image tags on both builders.
+
+# Scratch/generation-pipeline files that live under docs/ but were never
+# meant to be built into the site.
+exclude_docs: |
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
+  sims/TODO/**
+  learning-graph/logs/**
+  stories/story-ideas.md
+  stories/joseph-fourier/walkthrough.md
 
 # Markdown extensions for enhanced functionality
 markdown_extensions:

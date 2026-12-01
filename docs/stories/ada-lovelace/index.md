@@ -1,9 +1,9 @@
 ---
 title: Ada Lovelace and the First Programmer
 description: How a Victorian countess looked at a never-built steam-powered calculator and imagined software a century before computers existed — writing the world's first algorithm in 1843.
-image: /stories/ada-lovelace/cover.png
-og:image: /stories/ada-lovelace/cover.png
-twitter:image: /stories/ada-lovelace/cover.png
+image: stories/ada-lovelace/cover.png
+og:image: stories/ada-lovelace/cover.png
+twitter:image: stories/ada-lovelace/cover.png
 social:
    cards: false
 ---

@@ -3,6 +3,8 @@ title: Mathematics Functions
 description: An interactive intelligent textbook for IB Mathematics Functions.
 image: img/cover.png
 og:image: img/cover.png
+social:
+   cards: false
 ---
 
 # Welcome to Mathematics Functions

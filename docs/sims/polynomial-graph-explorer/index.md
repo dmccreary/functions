@@ -1,9 +1,9 @@
 ---
 title: Polynomial Graph Explorer
 description: Interactive p5.js MicroSim for polynomial graph explorer.
-image: /sims/polynomial-graph-explorer/polynomial-graph-explorer.png
-og:image: /sims/polynomial-graph-explorer/polynomial-graph-explorer.png
-twitter:image: /sims/polynomial-graph-explorer/polynomial-graph-explorer.png
+image: sims/polynomial-graph-explorer/polynomial-graph-explorer.png
+og:image: sims/polynomial-graph-explorer/polynomial-graph-explorer.png
+twitter:image: sims/polynomial-graph-explorer/polynomial-graph-explorer.png
 social:
    cards: false
 quality_score: 0

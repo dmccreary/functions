@@ -1,9 +1,9 @@
 ---
 title: René Descartes and the Language of Change
 description: How a sick Frenchman watching a fly crawl across his ceiling invented the coordinate system that united algebra and geometry — and rewired how humans see the world.
-image: /stories/rene-descartes/cover.png
-og:image: /stories/rene-descartes/cover.png
-twitter:image: /stories/rene-descartes/cover.png
+image: stories/rene-descartes/cover.png
+og:image: stories/rene-descartes/cover.png
+twitter:image: stories/rene-descartes/cover.png
 social:
    cards: false
 ---

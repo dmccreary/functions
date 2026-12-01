@@ -1,9 +1,9 @@
 ---
 title: Composite Function Machine
 description: Interactive p5.js MicroSim for composite function machine.
-image: /sims/composite-function-machine/composite-function-machine.png
-og:image: /sims/composite-function-machine/composite-function-machine.png
-twitter:image: /sims/composite-function-machine/composite-function-machine.png
+image: sims/composite-function-machine/composite-function-machine.png
+og:image: sims/composite-function-machine/composite-function-machine.png
+twitter:image: sims/composite-function-machine/composite-function-machine.png
 social:
    cards: false
 quality_score: 0

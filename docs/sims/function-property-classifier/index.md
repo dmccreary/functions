@@ -1,9 +1,9 @@
 ---
 title: Function Property Classifier
 description: Interactive p5.js MicroSim for function property classifier.
-image: /sims/function-property-classifier/function-property-classifier.png
-og:image: /sims/function-property-classifier/function-property-classifier.png
-twitter:image: /sims/function-property-classifier/function-property-classifier.png
+image: sims/function-property-classifier/function-property-classifier.png
+og:image: sims/function-property-classifier/function-property-classifier.png
+twitter:image: sims/function-property-classifier/function-property-classifier.png
 social:
    cards: false
 quality_score: 0

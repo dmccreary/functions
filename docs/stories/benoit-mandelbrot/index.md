@@ -1,9 +1,9 @@
 ---
-title: Benoit Mandelbrot: The Shape of Nature and Infinite Detail
+title: "Benoit Mandelbrot: The Shape of Nature and Infinite Detail"
 description: How Benoit Mandelbrot discovered fractal geometry, revealing that the rough, repeating shapes of coastlines, clouds, and markets follow mathematical functions.
-image: /stories/benoit-mandelbrot/cover.png
-og:image: /stories/benoit-mandelbrot/cover.png
-twitter:image: /stories/benoit-mandelbrot/cover.png
+image: stories/benoit-mandelbrot/cover.png
+og:image: stories/benoit-mandelbrot/cover.png
+twitter:image: stories/benoit-mandelbrot/cover.png
 social:
    cards: false
 ---

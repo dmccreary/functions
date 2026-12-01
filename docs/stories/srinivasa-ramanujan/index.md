@@ -1,9 +1,9 @@
 ---
 title: Ramanujan - The Infinity Dreamer Who Heard Math in Dreams
 description: How a self-taught clerk from colonial India dreamed infinite series into existence and rewrote number theory with functions no one had imagined before.
-image: /stories/srinivasa-ramanujan/cover.png
-og:image: /stories/srinivasa-ramanujan/cover.png
-twitter:image: /stories/srinivasa-ramanujan/cover.png
+image: stories/srinivasa-ramanujan/cover.png
+og:image: stories/srinivasa-ramanujan/cover.png
+twitter:image: stories/srinivasa-ramanujan/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Syukuro Manabe - The Climate Function
 description: How Syukuro Manabe built the first computer models of Earth's climate, turning physics and functions into the foundation of modern climate science and a Nobel Prize.
-image: /stories/syukuro-manabe/cover.png
-og:image: /stories/syukuro-manabe/cover.png
-twitter:image: /stories/syukuro-manabe/cover.png
+image: stories/syukuro-manabe/cover.png
+og:image: stories/syukuro-manabe/cover.png
+twitter:image: stories/syukuro-manabe/cover.png
 social:
    cards: false
 ---

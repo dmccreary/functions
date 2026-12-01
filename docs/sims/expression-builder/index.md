@@ -1,9 +1,9 @@
 ---
 title: Expression Builder MicroSim
 description: Interactive p5.js MicroSim for expression builder microsim.
-image: /sims/expression-builder/expression-builder.png
-og:image: /sims/expression-builder/expression-builder.png
-twitter:image: /sims/expression-builder/expression-builder.png
+image: sims/expression-builder/expression-builder.png
+og:image: sims/expression-builder/expression-builder.png
+twitter:image: sims/expression-builder/expression-builder.png
 social:
    cards: false
 quality_score: 0

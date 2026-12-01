@@ -1,9 +1,9 @@
 ---
 title: Frank Drake - Are We Alone? The Equation That Searched the Stars
 description: How astronomer Frank Drake turned a chalkboard equation into a global search for alien civilizations and launched the scientific field of SETI.
-image: /stories/frank-drake/cover.png
-og:image: /stories/frank-drake/cover.png
-twitter:image: /stories/frank-drake/cover.png
+image: stories/frank-drake/cover.png
+og:image: stories/frank-drake/cover.png
+twitter:image: stories/frank-drake/cover.png
 social:
    cards: false
 ---

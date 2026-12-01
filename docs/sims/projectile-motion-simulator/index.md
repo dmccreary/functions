@@ -1,9 +1,9 @@
 ---
 title: Projectile Motion Simulator
 description: Interactive p5.js MicroSim for projectile motion simulator.
-image: /sims/projectile-motion-simulator/projectile-motion-simulator.png
-og:image: /sims/projectile-motion-simulator/projectile-motion-simulator.png
-twitter:image: /sims/projectile-motion-simulator/projectile-motion-simulator.png
+image: sims/projectile-motion-simulator/projectile-motion-simulator.png
+og:image: sims/projectile-motion-simulator/projectile-motion-simulator.png
+twitter:image: sims/projectile-motion-simulator/projectile-motion-simulator.png
 social:
    cards: false
 quality_score: 0

@@ -1,9 +1,9 @@
 ---
-title: Katherine Johnson: Mapping the Unknown to the Moon
+title: "Katherine Johnson: Mapping the Unknown to the Moon"
 description: How NASA mathematician Katherine Johnson used functions, geometry, and courage to chart the orbital paths that carried American astronauts into space and safely home.
-image: /stories/katherine-johnson/cover.png
-og:image: /stories/katherine-johnson/cover.png
-twitter:image: /stories/katherine-johnson/cover.png
+image: stories/katherine-johnson/cover.png
+og:image: stories/katherine-johnson/cover.png
+twitter:image: stories/katherine-johnson/cover.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Exponential Growth and Decay Explorer
 description: Interactive p5.js MicroSim for exponential growth and decay explorer.
-image: /sims/exponential-growth-decay-explorer/exponential-growth-decay-explorer.png
-og:image: /sims/exponential-growth-decay-explorer/exponential-growth-decay-explorer.png
-twitter:image: /sims/exponential-growth-decay-explorer/exponential-growth-decay-explorer.png
+image: sims/exponential-growth-decay-explorer/exponential-growth-decay-explorer.png
+og:image: sims/exponential-growth-decay-explorer/exponential-growth-decay-explorer.png
+twitter:image: sims/exponential-growth-decay-explorer/exponential-growth-decay-explorer.png
 social:
    cards: false
 quality_score: 0

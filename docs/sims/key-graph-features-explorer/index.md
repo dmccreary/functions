@@ -1,9 +1,9 @@
 ---
 title: Key Graph Features Explorer
 description: Interactive p5.js MicroSim for key graph features explorer.
-image: /sims/key-graph-features-explorer/key-graph-features-explorer.png
-og:image: /sims/key-graph-features-explorer/key-graph-features-explorer.png
-twitter:image: /sims/key-graph-features-explorer/key-graph-features-explorer.png
+image: sims/key-graph-features-explorer/key-graph-features-explorer.png
+og:image: sims/key-graph-features-explorer/key-graph-features-explorer.png
+twitter:image: sims/key-graph-features-explorer/key-graph-features-explorer.png
 social:
    cards: false
 quality_score: 0
