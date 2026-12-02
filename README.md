@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/functions/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Ffunctions-blue?logo=github)](https://github.com/dmccreary/functions)
 [![MathJax](https://img.shields.io/badge/Math-MathJax-green?logo=latex)](https://www.mathjax.org/)
@@ -13,7 +14,7 @@ Visit the interactive intelligent textbook at: [https://dmccreary.github.io/func
 
 ## Overview
 
-This is an interactive, intelligent textbook on **IB Mathematics Functions** designed for high school International Baccalaureate Diploma Programme (SL and HL/AHL levels) students. Built using MkDocs with the Material theme and MathJax logic processing, it aims to clarify the concept of functional mapping, quadratic frameworks, polynomials, exponentials, and complex transformations.
+This is an interactive, intelligent textbook on **IB Mathematics Functions** designed for high school International Baccalaureate Diploma Programme (SL and HL/AHL levels) students. Built using MkDocs with the Material theme and MathJax logic processing (this project also builds with [Zensical](https://zensical.org), the Rust-based successor to MkDocs from the same team), it aims to clarify the concept of functional mapping, quadratic frameworks, polynomials, exponentials, and complex transformations.
 
 The textbook structures its outcomes around Bloom's Taxonomy (2001 revision) ensuring an optimal cognitive gradient from memorization to advanced analytical creations mapping back to realistic geometry and behavioral graphs. 
 
@@ -52,6 +53,7 @@ This project uses MkDocs with the Material theme:
 ```bash
 pip install mkdocs
 pip install mkdocs-material
+pip install zensical           # the new one
 ```
 
 ### Build and Serve Locally
@@ -60,12 +62,14 @@ Build the site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://localhost:8000`
@@ -122,6 +126,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[MathJax](https://www.mathjax.org/)** - High-quality mathematics display engine
 - **[GitHub Pages](https://pages.github.com/)** - Free hosting for open source projects
 
